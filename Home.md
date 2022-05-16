@@ -8,7 +8,7 @@ Welcome to the ikaStyle wiki!
 
 * **スプラトゥーン**<br>
 Nintendoから発売されているアクションシューティングゲームです。<br>
-弾ではなくインクを撃ち合うことを特徴とし、バトルはオンライン4対4の対人戦で行われます。<br>
+弾の代わりにインクを撃ち合うことを特徴とし、バトルはオンライン4対4の対人戦で行われます。<br>
 
 [<スプラトゥーン2公式> スプラトゥーンとは?](https://www.nintendo.co.jp/switch/aab6a/about/index.html)
 
