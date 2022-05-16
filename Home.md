@@ -40,30 +40,27 @@ Welcome to the ikaStyle wiki!
 [<スプラトゥーン2公式> ブキ・ギアについて](https://www.nintendo.co.jp/switch/aab6a/customize/index.html)
 
 # How to use ikaStyle
-* **新規登録**<br>
-<img src="https://user-images.githubusercontent.com/104102967/168549782-56ecc94d-1c80-4e61-bda4-f749ebc2fdea.png" height="400">
-<img src="https://user-images.githubusercontent.com/104102967/168549896-d1ca0d64-14db-4eb4-b207-5e84c46d7fde.png" height="400"><br>
-①ブキカテゴリーをスピナーから選択<br>
-②*ブキをスピナーから選択<br>
-③ギアを選択(タップでギア一覧のダイアログ表示)<br>
-④*ギアパワーを設定(下部のギアパワー一覧からドラッグ&ドロップ)<br>
-⑤ギアセット名を入力<br>
-⑥*保存ボタン押下<br>
-<br>
-<br>
-* **登録済ギアセット表示**<br>
-<img src="https://user-images.githubusercontent.com/104102967/168551689-d15a0f1c-919b-4431-b3a9-6975a16bcad8.png" height="400">
-<img src="https://user-images.githubusercontent.com/104102967/168553881-83c13c98-b80b-4637-a6ee-d8e27f6b84a8.png" height="400"><br>
-①ブキカテゴリーをスピナーから選択<br>
-②*ブキをスピナーから選択<br>
-③ギアセット表示<br>
-<br>
-<br>
+* **ギアセット新規登録**<br>
+01.ブキカテゴリーをスピナーから選択<br>
+02.*ブキをスピナーから選択<br>
+03.ギアを選択(タップでギア一覧のダイアログ表示)<br>
+04.*ギアパワーを設定(下部のギアパワー一覧からドラッグ&ドロップ)<br>
+05.ギアセット名を入力<br>
+06.保存ボタン押下<br>
+
+* **ギアセット表示**<br>
+07.ブキカテゴリーをスピナーから選択<br>
+08.*ブキをスピナーから選択<br>
+09.ギアセット表示<br>
+
 * **ギアセット削除**<br>
-<img src="https://user-images.githubusercontent.com/104102967/168554519-fe2f067e-b1c7-46bb-aa02-031a46a218b6.png" height="400">
-<img src="https://user-images.githubusercontent.com/104102967/168554538-438ec371-118b-4016-8104-abb3bdd37ff1.png" height="400">
-<img src="https://user-images.githubusercontent.com/104102967/168555385-4b4305b0-6d88-497d-8838-d11cc2074df0.png" height="400"><br>
-①*削除したいギアセットの削除ボタンを押下<br>
-②*表示された確認ダイアログで「はい」を押下<br>
+10.削除したいギアセットの削除ボタンを押下<br>
+11.表示された確認ダイアログで「はい」を押下<br>
 <br>
-*項目は必須入力
+*項目は必須入力<br>
+<img src="https://user-images.githubusercontent.com/104102967/168561789-ae2e33cc-7723-4cfb-b074-1f351ffdfa2c.png" height="400">
+<img src="https://user-images.githubusercontent.com/104102967/168561797-045a79bb-104d-479d-b4e7-37f24d10058d.png" height="400">
+<img src="https://user-images.githubusercontent.com/104102967/168558752-b97ed00e-69cf-4f9c-8131-0e29d36ab988.png" height="400">
+<img src="https://user-images.githubusercontent.com/104102967/168559433-f0eaf37b-f817-4143-a0b2-71e4e42760af.png" height="400">
+<img src="https://user-images.githubusercontent.com/104102967/168560696-d8b0c05b-f338-42e1-9ebc-014615da39ef.png" height="400"><br>
+<br>
