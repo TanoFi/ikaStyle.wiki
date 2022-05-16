@@ -59,8 +59,7 @@ Nintendoから発売されているアクションシューティングゲーム
 <br>
 *項目は必須入力<br>
 <img src="https://user-images.githubusercontent.com/104102967/168561789-ae2e33cc-7723-4cfb-b074-1f351ffdfa2c.png" height="400">
-<img src="https://user-images.githubusercontent.com/104102967/168561797-045a79bb-104d-479d-b4e7-37f24d10058d.png" height="400">
+<img src="https://user-images.githubusercontent.com/104102967/168565535-3a498bf6-15d8-4705-8496-afc026338fd2.png" height="400">
 <img src="https://user-images.githubusercontent.com/104102967/168558752-b97ed00e-69cf-4f9c-8131-0e29d36ab988.png" height="400">
 <img src="https://user-images.githubusercontent.com/104102967/168559433-f0eaf37b-f817-4143-a0b2-71e4e42760af.png" height="400">
-<img src="https://user-images.githubusercontent.com/104102967/168560696-d8b0c05b-f338-42e1-9ebc-014615da39ef.png" height="400"><br>
-<br>
+<img src="https://user-images.githubusercontent.com/104102967/168560696-d8b0c05b-f338-42e1-9ebc-014615da39ef.png" height="400">
