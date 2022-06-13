@@ -1,7 +1,8 @@
 Welcome to the ikaStyle wiki!
 
 # What is ikaStyle?
-『スプラトゥーン2』の中で作成した『ギアセット』を保管できるアプリです。<br>
+『スプラトゥーン2』の中で作成した『ギアセット』を保管できるAndroidアプリです。<br>
+[Google Playでインストール](https://play.google.com/store/apps/details?id=com.splatool.ikastyle)
 
 # Technical words
 このアプリを使う上で理解が必要な専門用語を解説します。
